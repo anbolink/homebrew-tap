@@ -2,7 +2,7 @@
 
 # AnBoLink Homebrew Tap
 
-**Official Homebrew tap for AnBoLink zero-dependency CLI & MCP diagnostic tools — check residential IPs, proxies, DNS leaks & AI platform unlocks straight from your terminal.**
+**AnBoLink 零依赖 CLI 与 MCP 诊断工具官方 Homebrew Tap —— 打开终端一行命令测真假家宽、代理可用性、DNS 泄漏与 19 个海外 AI 平台解锁。**
 
 <p>
   <img src="https://img.shields.io/badge/homebrew-tap-0581FA?style=flat-square&labelColor=0F172A" alt="Homebrew Tap" />
@@ -14,11 +14,13 @@
 </p>
 
 <p>
-  <a href="https://www.anbolink.com/tools/proxy-check-cli">Online Tool</a> ·
-  <a href="https://github.com/anbolink/proxy-check-cli">Source Code</a> ·
+  <strong>简体中文</strong> ·
+  <a href="https://github.com/anbolink/homebrew-tap/blob/main/README.en.md">English</a> ·
+  <a href="https://www.anbolink.com/zh/tools/proxy-check-cli">在线工具页</a> ·
+  <a href="https://github.com/anbolink/proxy-check-cli">源码仓库</a> ·
   <a href="https://www.npmjs.com/package/@anbowork/proxy-check-cli">npm</a> ·
   <a href="https://hub.docker.com/r/anbohq/proxy-check-cli">Docker Hub</a> ·
-  <a href="https://www.anbolink.com/proxy-ip">Residential IP</a>
+  <a href="https://www.anbolink.com/zh/proxy-ip">独享住宅 IP</a>
 </p>
 
 ```bash
@@ -26,91 +28,91 @@ brew install anbolink/tap/proxy-check
 ```
 
 <p>
-  <img src="https://raw.githubusercontent.com/anbolink/proxy-check-cli/main/assets/demo.gif?v=5" alt="proxy-check-cli interactive terminal demo" width="860" />
+  <img src="https://raw.githubusercontent.com/anbolink/proxy-check-cli/main/assets/demo.gif?v=5" alt="proxy-check-cli 本机家宽评级与 AI 解锁动态演示" width="860" />
 </p>
 
 </div>
 
-> Credentials never leave your machine. Passwords are always masked as `***` in terminal and JSON output.
+> 账密仅在本地握手，绝不上传；终端与 JSON 输出一律脱敏为 `***`。
 
 ---
 
-## Available Formulae
+## 可用 Formula
 
-| Formula | Version | Description | Install |
+| Formula | 版本 | 简介 | 安装命令 |
 | :--- | :--- | :--- | :--- |
-| **`proxy-check`** | `0.4.5` | Zero-dependency CLI & stdio MCP server for SOCKS5/SOCKS4/HTTP/HTTPS proxy verification, residential/ISP IP grading, and 19 AI platform unlock checks | `brew install anbolink/tap/proxy-check` |
+| **`proxy-check`** | `0.4.5` | 零依赖 CLI 与 stdio MCP Server：支持 SOCKS5/SOCKS4/HTTP/HTTPS 代理验证、真假家宽/原生 IP 评级与 19 个海外 AI 平台解锁检测 | `brew install anbolink/tap/proxy-check` |
 
 ---
 
-## Why `proxy-check`
+## 为什么好用
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anbolink/proxy-check-cli/main/assets/vs-mainstream.png?v=5" alt="proxy-check-cli vs curl, IP checkers, and Python scripts" width="860" />
+  <img src="https://raw.githubusercontent.com/anbolink/proxy-check-cli/main/assets/vs-mainstream.png?v=5" alt="proxy-check-cli 对比 curl、IP 检测站与 Python 脚本" width="860" />
 </p>
 
-- **Spot real home broadband instantly** — Combines ASN/ISP, rDNS, and RIPEstat RIR checks to distinguish native residential IPs from hosting datacenters with an `S–D` purity grade.
-- **AI & streaming unlocks in one pass** — Tests OpenAI, Claude, Gemini, Grok (xAI), Meta Muse, and Cursor by default; pass `--ai all` for **19 overseas AI platforms** (`grok-web`, `muse-web`, `copilot`, `windsurf`, `mistral`, `openrouter`, `groq`, `cohere`, etc.) or `--media` for Netflix, YouTube, Disney+, TikTok, and Spotify.
-- **Zero deps · Local redaction** — No browser logins or extra packages. Scans local Clash / v2rayN / Surge ports and keeps proxy credentials strictly local, masked as `***`.
+- **真假家宽一眼看穿**：结合 ASN / ISP、rDNS 与 RIPEstat RIR 核验，区分原生住宅 IP 与机房托管 IP，输出 `S–D` 风险纯度评级。
+- **AI 与流媒体全覆盖**：默认检测 OpenAI / Claude / Gemini / Grok (xAI) / Meta Muse / Cursor，加 `--ai all` 覆盖 **19 个主流海外 AI 平台**（含 `grok-web`、`muse-web`、`copilot`、`windsurf`、`mistral`、`openrouter`、`groq`、`cohere` 等），加 `--media` 同步测 Netflix / YouTube / Disney+ / TikTok / Spotify。
+- **零依赖 · 纯本地脱敏**：无需额外依赖或登录网页，支持 Clash / v2rayN / Surge 本机端口扫描，所有代理账密仅在本地握手并自动脱敏为 `***`。
 
 ---
 
-## Quick Start & Examples
+## 快速上手与详细示例
 
-### 1. Check your current IP, grade & AI unlocks
+### 1. 测本机 IP、家宽评级与 AI 解锁
 
 ```bash
-# Default check: egress IP, residential/ISP grade & core AI unlocks
+# 默认自检：出口 IP、住宅/家宽评级与核心 AI 平台解锁
 proxy-check
 
-# Mask IP & hide rDNS/local DNS for clean screenshot sharing
+# 截图发群：自动打码 IP 并隐藏 rDNS / 本地 DNS
 proxy-check --share
 
-# Check all 19 AI platforms + streaming services
+# 一次性检测全部 19 个海外 AI 平台与流媒体解锁
 proxy-check --ai all --media
 
-# Bypass environment proxy variables (HTTP_PROXY / ALL_PROXY)
+# 绕过环境变量代理（HTTP_PROXY / ALL_PROXY）直连检测
 proxy-check --direct
 ```
 
-### 2. Scan local proxy client ports (Clash / v2rayN / sing-box / Surge)
+### 2. 扫本机代理客户端端口（Clash / v2rayN / sing-box / Surge）
 
 ```bash
 proxy-check scan
 ```
 
-### 3. Inspect any IP or verify a single proxy
+### 3. 查任意 IP 或验证单条代理
 
 ```bash
-# Check whether an IPv4/IPv6 address is residential or native
+# 深度核验任意 IPv4/IPv6 是否为原生住宅 IP
 proxy-check 73.15.1.1 --deep
 
-# Verify an authenticated SOCKS5 proxy (password stays local, printed as ***)
+# 验证带鉴权的 SOCKS5 代理（账密仅本地握手，输出脱敏为 ***）
 proxy-check socks5://user:pass@198.51.100.10:1080 --deep
 ```
 
-### 4. Batch filter home broadband proxies & export CSV
+### 4. 批量筛选真家宽并导出 CSV
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anbolink/proxy-check-cli/main/assets/scan-demo.gif?v=5" alt="proxy-check-cli batch residential and AI filter demo" width="860" />
+  <img src="https://raw.githubusercontent.com/anbolink/proxy-check-cli/main/assets/scan-demo.gif?v=5" alt="proxy-check-cli 批量筛选真家宽与 AI 解锁代理动态演示" width="860" />
 </p>
 
 ```bash
-# Filter from a proxy list file and export passing proxies as CSV
+# 从文件批量筛选并导出可用代理为 CSV
 proxy-check -f proxies.txt \
   --only-home --only-native --clean-only --country US \
   --require-ai openai,claude --sort latency \
   --export-ok clean-us-home.csv --export-format csv
 
-# Or pipe directly from STDIN
+# 也支持管道直接传入
 cat proxies.txt | proxy-check --only-residential --sort latency
 ```
 
 ---
 
-## MCP Server Setup (Claude Desktop / Cursor / Windsurf / Claude Code)
+## MCP Server 配置（Claude Desktop / Cursor / Windsurf / Claude Code）
 
-Because Homebrew installs `proxy-check` natively on your `PATH`, MCP clients can launch it directly with zero `npx` startup delay:
+Homebrew 会把 `proxy-check` 直接装进系统 `PATH`，MCP 客户端可直接启动，免去 `npx` 联网拉包延迟：
 
 ```json
 {
@@ -123,37 +125,37 @@ Because Homebrew installs `proxy-check` natively on your `PATH`, MCP clients can
 }
 ```
 
-Built-in MCP tools (5):
-- `check_ip` — Inspect IPv4/IPv6 residential/native/risk status & grade (omit `ips` to check the current machine)
-- `check_proxy` — Verify SOCKS5/SOCKS4/HTTP/HTTPS proxies locally with redacted output
-- `check_ai_access` — Probe reachability across 19 AI platforms
-- `filter_proxies` — Batch filter proxies by residential/native status, risk, country, latency, and AI access
-- `scan_local_proxies` — Discover local Clash / v2rayN / sing-box / Surge ports vs direct egress
+内置 5 个 MCP 工具：
+- `check_ip` — 查询 IPv4/IPv6 的住宅 / 原生 / 风险与评级（不传 `ips` 自动查本机）
+- `check_proxy` — 本地验证 SOCKS5/SOCKS4/HTTP/HTTPS 代理并自动脱敏输出
+- `check_ai_access` — 探测 19 个主流海外 AI 平台连通与解锁情况
+- `filter_proxies` — 按住宅 / 原生 / 风险分 / 国家 / 延迟与 AI 解锁批量筛选代理
+- `scan_local_proxies` — 扫描本机 Clash / v2rayN / sing-box / Surge 端口并对比直连出口
 
 ---
 
-## Upgrade & Uninstall
+## 升级与卸载
 
 ```bash
-# Upgrade to the latest version
+# 升级到最新版本
 brew update && brew upgrade anbolink/tap/proxy-check
 
-# Uninstall formula
+# 卸载 formula
 brew uninstall proxy-check
 
-# Remove tap (optional)
+# 移除 tap（可选）
 brew untap anbolink/tap
 ```
 
 ---
 
-## Other Install Options & Free Web Tools
+## 其他安装方式与免登录网页工具
 
-- **Run via npx (no install)**: `npx @anbowork/proxy-check-cli`
-- **Run via Docker (`linux/amd64` + `linux/arm64`)**: `docker run --rm anbohq/proxy-check-cli`
-- **Source Repository**: [github.com/anbolink/proxy-check-cli](https://github.com/anbolink/proxy-check-cli)
+- **免安装 npx 运行**：`npx @anbowork/proxy-check-cli`
+- **Docker 运行（`linux/amd64` + `linux/arm64`）**：`docker run --rm anbohq/proxy-check-cli`
+- **源码仓库**：[github.com/anbolink/proxy-check-cli](https://github.com/anbolink/proxy-check-cli)
 
-**Free Browser Tools**: [CLI Tool Page](https://www.anbolink.com/tools/proxy-check-cli) · [SOCKS5 Checker](https://www.anbolink.com/tools/socks5-proxy-test) · [HTTP Checker](https://www.anbolink.com/tools/http-proxy-test) · [DNS Leak](https://www.anbolink.com/tools/dns-leak) · [WebRTC Leak](https://www.anbolink.com/tools/webrtc-leak) · [ASN Lookup](https://www.anbolink.com/tools/asn-lookup) · [Residential IP](https://www.anbolink.com/proxy-ip)
+**免登录网页工具**：[命令行工具页](https://www.anbolink.com/zh/tools/proxy-check-cli) · [SOCKS5 检测](https://www.anbolink.com/zh/tools/socks5-proxy-test) · [HTTP 检测](https://www.anbolink.com/zh/tools/http-proxy-test) · [DNS 泄漏](https://www.anbolink.com/zh/tools/dns-leak) · [WebRTC 泄漏](https://www.anbolink.com/zh/tools/webrtc-leak) · [ASN 查询](https://www.anbolink.com/zh/tools/asn-lookup) · [独享住宅 IP](https://www.anbolink.com/zh/proxy-ip)
 
 <div align="center">
   <a href="https://github.com/anbolink/proxy-check-cli/blob/main/LICENSE">MIT License</a> · Maintained for <a href="https://www.anbolink.com">AnBoLink</a>
