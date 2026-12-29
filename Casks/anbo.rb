@@ -3,15 +3,15 @@ cask "anbo" do
 
   on_arm do
     sha256 "eeca33982661848470bb12ffafd782fd41e50231abaa614dff20b335147c7c31"
-    url "https://github.com/anbolink/releases/releases/download/v#{version}/AnBo-macOS_#{version}_arm64.dmg"
+    url "https://github.com/anbolink/releases/releases/download/v1.1.122/AnBo-macOS_1.1.122_arm64.dmg"
   end
   on_intel do
     sha256 "b97163cdef44884473021c81fa43070a0f75a70332254e7776c19edab48ae0c7"
-    url "https://github.com/anbolink/releases/releases/download/v#{version}/AnBo-macOS_#{version}_x64.dmg"
+    url "https://github.com/anbolink/releases/releases/download/v1.1.122/AnBo-macOS_1.1.122_x64.dmg"
   end
 
   name "AnBo"
-  desc "Global VPN client with dedicated residential & ISP IPs, smart routing, and HTTP/SOCKS5 proxy"
+  desc "Desktop client for AnboVPN with encrypted tunneling, dedicated residential IPs, and proxy access"
   homepage "https://www.anbolink.com"
 
   livecheck do
