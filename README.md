@@ -43,6 +43,14 @@ brew install anbolink/tap/proxy-check
 | :--- | :--- | :--- | :--- |
 | **`proxy-check`** | `0.4.5` | Zero-dependency CLI & stdio MCP server for SOCKS5/SOCKS4/HTTP/HTTPS proxy verification, residential/ISP IP grading, and 19 AI platform unlock checks | `brew install anbolink/tap/proxy-check` |
 
+## Available Casks (macOS Desktop)
+
+| Cask | Version | Description | Install |
+| :--- | :--- | :--- | :--- |
+| **`anbo`** | `1.1.122` | Official [Anbo VPN](https://www.anbolink.com/download) macOS desktop client (Apple notarized, Apple Silicon & Intel) — Dedicated IP, ISP residential IP, smart routing, TUN mode, and HTTP/SOCKS5 proxy | `brew install --cask anbolink/tap/anbo` |
+
+> Upgrade: `brew update && brew upgrade --cask anbolink/tap/anbo` · Direct downloads: [anbolink.com/download](https://www.anbolink.com/download) · [GitHub Releases](https://github.com/anbolink/releases)
+
 ---
 
 ## Why `proxy-check`

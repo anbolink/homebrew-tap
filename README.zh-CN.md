@@ -43,6 +43,14 @@ brew install anbolink/tap/proxy-check
 | :--- | :--- | :--- | :--- |
 | **`proxy-check`** | `0.4.5` | 零依赖 CLI 与 stdio MCP Server：支持 SOCKS5/SOCKS4/HTTP/HTTPS 代理验证、真假家宽/原生 IP 评级与 19 个海外 AI 平台解锁检测 | `brew install anbolink/tap/proxy-check` |
 
+## 可用 Cask（macOS 桌面端）
+
+| Cask | 版本 | 简介 | 安装命令 |
+| :--- | :--- | :--- | :--- |
+| **`anbo`** | `1.1.122` | [Anbo VPN](https://www.anbolink.com/zh/download) macOS 官方桌面客户端（Apple 公证，支持 Apple Silicon 与 Intel）—— 独享 IP、ISP 家宽 IP、智能分流、TUN 模式与 HTTP/SOCKS5 代理 | `brew install --cask anbolink/tap/anbo` |
+
+> 升级：`brew update && brew upgrade --cask anbolink/tap/anbo` · 官方下载页：[anbolink.com/zh/download](https://www.anbolink.com/zh/download) · [GitHub Releases](https://github.com/anbolink/releases)
+
 ---
 
 ## 为什么好用
