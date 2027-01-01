@@ -1,13 +1,13 @@
 cask "anbo" do
-  version "1.1.131"
+  version "1.1.132"
 
   on_arm do
-    sha256 "1f0f7cd9a9573eaa222889d732dd05bbeb7dbdaf2a246ef464ac66378694042d"
-    url "https://github.com/anbolink/releases/releases/download/v1.1.131/AnBo-macOS_1.1.131_arm64.dmg"
+    sha256 "84a5729a86f2ec2ac123b8469b70974c179a6eb0fdf6201e75b3081bb298e7e5"
+    url "https://github.com/anbolink/releases/releases/download/v1.1.132/AnBo-macOS_1.1.132_arm64.dmg"
   end
   on_intel do
-    sha256 "12f033166374784ce96a11f5461916355695c71483c7744ece89261f098e41e7"
-    url "https://github.com/anbolink/releases/releases/download/v1.1.131/AnBo-macOS_1.1.131_x64.dmg"
+    sha256 "400c55a3dae251ec3e2ea94942f73b3d096320e0f81ad9523537e69d7c043a97"
+    url "https://github.com/anbolink/releases/releases/download/v1.1.132/AnBo-macOS_1.1.132_x64.dmg"
   end
 
   name "AnBo"
